@@ -73,95 +73,77 @@ Python • Machine Learning
 * Participated in hands-on learning and practical implementation tasks.
 * Strengthened problem-solving and programming skills through project work.
 </details>
-<div align="center">
-Project
 
-Stack
 
-Highlights
+ <h2>🚀 Featured Projects</h2>
 
-Expense Tracker￼
+<ul>
+  <li>
+    <b>Expense Tracker</b><br>
+    <b>Stack:</b> Python<br>
+    <b>Highlights:</b> Daily expense management, file handling, and expense tracking.
+  </li>
+  <br>
 
-Python
+  <li>
+    <b>Portfolio Website</b><br>
+    <b>Stack:</b> HTML, CSS, JavaScript<br>
+    <b>Highlights:</b> Personal portfolio showcasing skills and projects.
+  </li>
+  <br>
 
-Daily expense management, file handling, expense tracking
+  <li>
+    <b>Text Analyzer Tool</b><br>
+    <b>Stack:</b> Python<br>
+    <b>Highlights:</b> Word count, vowel count, and repeated word detection.
+  </li>
+</ul>
 
-Portfolio Website￼
+<hr>
 
-HTML, CSS, JavaScript
+<h2>🏆 Achievements</h2>
 
-Personal portfolio showcasing skills and projects
+<ul>
+  <li>📜 IBM Certification – Web Development Fundamentals</li>
+  <li>🤖 IBM Certification – Artificial Intelligence Fundamentals</li>
+  <li>🍃 MongoDB Certification – MongoDB Course Certification</li>
+  <li>⌨️ Typewriting Certification – English Higher & Lower</li>
+</ul>
 
-Text Analyzer Tool
+<hr>
 
-Python
+<h2>🎓 Education</h2>
 
-Word count, vowel count, repeated word 
-</div>
-<div align="center">
-🏆
+<ul>
+  <li>
+    <b>MCA</b><br>
+    Hindusthan College of Engineering and Technology<br>
+    2025–2027<br>
+    CGPA: 8.1 (Up to 2nd Semester)
+  </li>
+  <br>
 
-Achievement
+  <li>
+    <b>BCA</b><br>
+    Muthayammal College of Arts & Science<br>
+    2025<br>
+    Score: 75%
+  </li>
+  <br>
 
-Details
+  <li>
+    <b>HSC</b><br>
+    A.E.T Hr. Sec. School<br>
+    2022<br>
+    Score: 73%
+  </li>
+</ul>
 
-📜
+<hr>
 
-IBM Certification
+<h2>🌱 Currently Learning</h2>
 
-Web Development Fundamentals
-
-🤖
-
-IBM Certification
-
-Artificial Intelligence Fundamentals
-
-🍃
-
-MongoDB Certification
-
-MongoDB Course Certification
-
-⌨️
-
-Typewriting Certification
-
-English Higher & Lower
-</div>
-<div align="center">
-Degree
-
-Institution
-
-Year
-
-Score
-
-MCA
-
-Hindusthan College of Engineering and Technology
-
-2025–2027
-
-CGPA 8.1 (Up to 2nd Semester)
-
-BCA
-
-Muthayammal College of Arts & Science
-
-2025
-
-75%
-
-HSC
-
-A.E.T Hr. Sec. School
-
-2022
-
-73%
-</div>
+<pre>
 🌱 Spring Boot → REST APIs, MVC Architecture, Backend Development
 
 ☕ Java → OOP, Collections Framework, JDBC
@@ -171,6 +153,20 @@ A.E.T Hr. Sec. School
 🤖 Artificial Intelligence → ML Fundamentals, AI Concepts
 
 🚀 Software Development → Clean Code, Git Workflows
+</pre>
+
+<hr>
+
+<h2>♟️ Beyond Coding</h2>
+
+<ul>
+  <li>♟️ Playing Chess</li>
+  <li>🍳 Cooking</li>
+  <li>📚 Learning New Technologies</li>
+  <li>💻 Building Practical Software Projects</li>
+</ul>
+
+
 <p align="center">
 <a href="mailto:sri741815@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
@@ -186,12 +182,6 @@ A.E.T Hr. Sec. School
 <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 </p>
-♟️ Beyond Coding
-
-* ♟️ Playing Chess
-* 🍳 Cooking
-* 📚 Learning New Technologies
-* 💻 Building Practical Software Projects
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkl"/>
 
